@@ -2,7 +2,7 @@
 
 En este repositorio se encuentra todo el software elaborado en Python para  el desarrollo del proyecto PointCloudLM. <br>
 
-Este proyecto se desarrollo utilizando un enviroment de Python 2.7 en Anaconda.
+Este proyecto se desarrollo utilizando un environment de Python 2.7 en Anaconda.
 
 ### Librerias empleadas:
 
